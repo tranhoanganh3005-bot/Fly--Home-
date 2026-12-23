@@ -165,6 +165,213 @@ ja:{name:"日本語", hook:"あなたのリラックスタイプは？", sub:"5�
   foot:["止まらないエクスプローラー","旅を歩数で測るあなた。脚にはひんやりリセットを。","花王 貼る炭酸ジェルパック FOOT","疲れた脚に、ひんやり爽快感。","一日歩いたあと、ホテルで。","立ち仕事や歩いた日の終わりに。"],
   back:["ステディ・トラベラー","長い移動と行列の疲れは腰に。やさしいぬくもりが合うタイプ。","めぐりズム 蒸気の温熱シート 腰用","休みながら使える蒸気のぬくもり。","長い移動やフライトのあと、ホテルで。","長時間座ったあとに。"]}}
 };
+// Texts for saving answers: privacy note, second suggestion, and the 3 optional questions
+const EXTRA = {
+ "en": {
+  "privacy": "Your answers are saved without your name or email, so our student team can learn what travellers need.",
+  "also": "Also nice after a long flight",
+  "more": "Optional: 3 quick taps to help our project",
+  "thanks": "Thank you! That really helps.",
+  "qs": [
+   [
+    "Where are you in your trip?",
+    [
+     "Just arrived in Singapore",
+     "About to fly out",
+     "Neither"
+    ]
+   ],
+   [
+    "Did you know MegRhythm Steam Eye Mask?",
+    [
+     "I have used it",
+     "I knew it but never used it",
+     "It is new to me"
+    ]
+   ],
+   [
+    "Would you pick up the eye mask today?",
+    [
+     "Yes",
+     "Not sure what it does or how to use it",
+     "It seems expensive",
+     "No time to shop",
+     "I don't need it"
+    ]
+   ]
+  ]
+ },
+ "zh": {
+  "privacy": "我们会保存你的回答，但不收集姓名或邮箱，仅供学生团队了解旅客需求。",
+  "also": "长途飞行后也很适合",
+  "more": "选答：再点 3 下，帮助我们的项目",
+  "thanks": "谢谢！你的回答很有帮助。",
+  "qs": [
+   [
+    "你现在处于旅途的哪个阶段？",
+    [
+     "刚到新加坡",
+     "即将乘机离开",
+     "都不是"
+    ]
+   ],
+   [
+    "你知道 MegRhythm 蒸汽眼罩吗？",
+    [
+     "用过",
+     "知道，但没用过",
+     "第一次听说"
+    ]
+   ],
+   [
+    "今天会买蒸汽眼罩吗？",
+    [
+     "会",
+     "不清楚效果或用法",
+     "感觉有点贵",
+     "没时间买",
+     "不需要"
+    ]
+   ]
+  ]
+ },
+ "id": {
+  "privacy": "Jawabanmu disimpan tanpa nama atau email, agar tim mahasiswa kami memahami kebutuhan wisatawan.",
+  "also": "Cocok juga setelah penerbangan panjang",
+  "more": "Opsional: 3 ketukan singkat untuk membantu proyek kami",
+  "thanks": "Terima kasih! Jawabanmu sangat membantu.",
+  "qs": [
+   [
+    "Kamu sedang di tahap perjalanan yang mana?",
+    [
+     "Baru tiba di Singapura",
+     "Akan segera terbang",
+     "Bukan keduanya"
+    ]
+   ],
+   [
+    "Apakah kamu tahu MegRhythm Steam Eye Mask?",
+    [
+     "Pernah memakainya",
+     "Tahu, tapi belum pernah memakai",
+     "Baru tahu sekarang"
+    ]
+   ],
+   [
+    "Mau membeli masker mata ini hari ini?",
+    [
+     "Ya",
+     "Belum paham manfaat atau cara pakainya",
+     "Sepertinya mahal",
+     "Tidak ada waktu belanja",
+     "Tidak membutuhkannya"
+    ]
+   ]
+  ]
+ },
+ "vi": {
+  "privacy": "Câu trả lời được lưu mà không kèm tên hay email, để nhóm sinh viên chúng tôi hiểu nhu cầu của khách du lịch.",
+  "also": "Cũng hợp sau chuyến bay dài",
+  "more": "Không bắt buộc: chạm thêm 3 lần để giúp dự án",
+  "thanks": "Cảm ơn bạn! Câu trả lời rất có ích.",
+  "qs": [
+   [
+    "Bạn đang ở chặng nào của chuyến đi?",
+    [
+     "Vừa đến Singapore",
+     "Sắp bay đi",
+     "Không phải cả hai"
+    ]
+   ],
+   [
+    "Bạn có biết mặt nạ hơi ấm MegRhythm không?",
+    [
+     "Đã từng dùng",
+     "Biết nhưng chưa dùng",
+     "Giờ mới biết"
+    ]
+   ],
+   [
+    "Hôm nay bạn có muốn mua mặt nạ mắt này không?",
+    [
+     "Có",
+     "Chưa rõ công dụng hoặc cách dùng",
+     "Có vẻ đắt",
+     "Không có thời gian mua",
+     "Không cần"
+    ]
+   ]
+  ]
+ },
+ "ja": {
+  "privacy": "回答は、名前やメールアドレスなしで保存し、学生チームが旅行者のニーズを知るために使います。",
+  "also": "長いフライトのあとにもおすすめ",
+  "more": "任意：あと3問だけ、ご協力ください",
+  "thanks": "ありがとうございました！",
+  "qs": [
+   [
+    "今、旅のどの段階ですか？",
+    [
+     "シンガポールに着いたところ",
+     "これから飛行機に乗る",
+     "どちらでもない"
+    ]
+   ],
+   [
+    "「めぐりズム 蒸気でホットアイマスク」を知っていましたか？",
+    [
+     "使ったことがある",
+     "知っていたが、使ったことはない",
+     "今、初めて知った"
+    ]
+   ],
+   [
+    "今日、アイマスクを買ってみたいですか？",
+    [
+     "はい",
+     "効果や使い方がよく分からない",
+     "値段が高そう",
+     "買う時間がない",
+     "必要ない"
+    ]
+   ]
+  ]
+ }
+};
+// Source for warmth time and scents: Kao Singapore, https://www.kao.com/sg/news/2026/20260501-004/
+const USE = {
+ "en": [
+  "How to use",
+  "1. Open the pouch  2. Hook it over your ears  3. Close your eyes for about 20 minutes",
+  "Scents",
+  "Unscented, Lavender, Chamomile, Yuzu, Osmanthus, Forest. Prefer no scent? Choose Unscented. The range may differ by store."
+ ],
+ "zh": [
+  "使用方法",
+  "1. 打开包装  2. 挂在耳朵上  3. 闭眼休息约 20 分钟",
+  "香味",
+  "无香、薰衣草、洋甘菊、柚子、桂花、森林。不喜欢香味可选无香。各店供应可能不同。"
+ ],
+ "id": [
+  "Cara pakai",
+  "1. Buka kemasan  2. Kaitkan ke telinga  3. Pejamkan mata sekitar 20 menit",
+  "Aroma",
+  "Tanpa aroma, Lavender, Kamomil, Yuzu, Osmanthus, Hutan. Tidak suka wangi? Pilih tanpa aroma. Pilihan bisa berbeda di tiap toko."
+ ],
+ "vi": [
+  "Cách dùng",
+  "1. Mở túi  2. Đeo vào tai  3. Nhắm mắt nghỉ khoảng 20 phút",
+  "Mùi hương",
+  "Không mùi, oải hương, cúc La Mã, yuzu, hoa mộc, rừng cây. Không thích mùi thì chọn loại không mùi. Mỗi cửa hàng có thể bán loại khác nhau."
+ ],
+ "ja": [
+  "使い方",
+  "1. 袋を開ける　2. 耳にかける　3. 目を閉じて約20分休む",
+  "香りの選び方",
+  "無香料、ラベンダー、カモミール、ゆず、キンモクセイ、森の香り。香りが苦手な方は無香料を。取り扱いは店舗によって異なります。"
+ ]
+};
+const useHTML = () => { const u = USE[lang]; return `<div><div class="label">${esc(u[0])}</div><p>${esc(u[1])}</p></div><div><div class="label">${esc(u[2])}</div><p>${esc(u[3])}</p></div>`; };
 // points per answer: [eye, shoulder, foot, back]
 const W = [
  [[0,0,2,0],[0,0,1,1],[2,0,0,0],[0,2,0,0]],
@@ -190,6 +397,22 @@ let lang = pickLang();
 try { const s = localStorage.getItem("relax-lang"); if (s && T[s]) lang = s; } catch(e) {}
 let step = -1, answers = [];
 
+// Paste the Apps Script web app URL (ends with /exec) between the quotes. Empty = nothing is saved.
+const SAVE_URL = "https://script.google.com/macros/s/AKfycbxDc2rH7fOiNW-fFse2s64knA-Jpph3l1biO00sdJGMHG9R2OcTJecaNzc_4GstOsXbEA/exec";
+let finished = false, extra = [], saveId = "", isRepeat = false;
+
+function startRecord(){
+  saveId = Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+  extra = [];
+  try { isRepeat = isRepeat || localStorage.getItem("relax-done") === "1"; } catch(e) {}
+}
+// Sends the whole record each time; the sheet keeps one row per id. A failed save never blocks the visitor.
+function save(type){
+  if (!SAVE_URL) return;
+  fetch(SAVE_URL, {method:"POST", mode:"no-cors", keepalive:true, headers:{"Content-Type":"text/plain"},
+    body: JSON.stringify({id:saveId, lang, repeat:isRepeat, answers, type, extra})}).catch(() => {});
+}
+
 const view = document.getElementById("view");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -208,15 +431,15 @@ function render(){
   renderLangs();
   document.getElementById("foot").textContent = t.foot;
   if (step < 0){
-    view.innerHTML = `<div class="card">${ballsHTML()}<h1>${esc(t.hook)}</h1><p class="muted">${esc(t.sub)}</p><button class="btn" id="go">${esc(t.start)} · ${esc(t.time)}</button></div>`;
-    document.getElementById("go").onclick = () => { step = 0; answers = []; render(); };
+    view.innerHTML = `<div class="card">${ballsHTML()}<h1>${esc(t.hook)}</h1><p class="muted">${esc(t.sub)}</p><button class="btn" id="go">${esc(t.start)} · ${esc(t.time)}</button><p class="note">${esc(EXTRA[lang].privacy)}</p></div>`;
+    document.getElementById("go").onclick = () => { step = 0; answers = []; startRecord(); render(); };
     return;
   }
   if (step < t.qs.length){
     const [q, opts] = t.qs[step];
     const prog = t.qs.map((_,i)=>`<span class="${i<=step?"on":""}"></span>`).join("");
     view.innerHTML = `<div class="card"><div class="progress" aria-hidden="true">${prog}</div><div class="qnum">${esc(t.q)} ${step+1} / ${t.qs.length}</div><h2>${esc(q)}</h2><div class="opts">${opts.map((o,i)=>`<button type="button" class="opt" data-i="${i}"><span class="k">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div></div>`;
-    view.querySelectorAll(".opt").forEach(b => b.onclick = () => { answers[step] = +b.dataset.i; step++; render(); });
+    view.querySelectorAll(".opt").forEach(b => b.onclick = () => { answers[step] = +b.dataset.i; step++; if (step === t.qs.length) finished = true; render(); });
     view.querySelector(".opt").focus({preventScroll:true});
     return;
   }
@@ -224,6 +447,11 @@ function render(){
   answers.forEach((a,qi) => W[qi][a].forEach((p,k) => score[k] += p));
   let best = 0; score.forEach((v,k) => { if (v > score[best]) best = k; });
   const key = KEYS[best], ty = t.types[key], max = Math.max(...score, 1);
+  if (finished) {
+    finished = false;
+    save(key);
+    try { localStorage.setItem("relax-done", "1"); } catch(e) {}
+  }
   const rows = score.map((v,k)=>`<div class="row"><span>${esc(t.areas[k])}</span><div class="bar"><b style="width:${Math.round(v/max*100)}%"></b></div><span class="v">${Math.round(v/max*100)}</span></div>`).join("");
   view.innerHTML = `<div class="card">
     <div class="label">${esc(t.your)}</div>
@@ -233,10 +461,21 @@ function render(){
     <div class="match"><div class="label">${esc(t.match)}</div><div class="prod">${esc(ty[2])}</div><p class="muted">${esc(ty[3])} ${esc(t.madein)}</p>
       <div><div class="label">${esc(t.trip)}</div><p>${esc(ty[4])}</p></div>
       <div><div class="label">${esc(t.home)}</div><p>${esc(ty[5])}</p></div>
-      ${key==="eye" ? "" : `<p class="note">${esc(t.avail)}</p>`}</div>
+      ${key==="eye" ? useHTML() : `<p class="note">${esc(t.avail)}</p>`}</div>
+    ${key==="eye" ? "" : `<div class="match"><div class="label">${esc(EXTRA[lang].also)}</div><div class="prod">${esc(t.types.eye[2])}</div><p class="muted">${esc(t.types.eye[3])}</p>${useHTML()}</div>`}
     <div class="cta"><div class="label">${esc(t.ctaL)}</div><p>${esc(t.cta)}</p></div>
+    <div id="more"></div>
     <button class="btn ghost" id="again">${esc(t.again)}</button></div>`;
-  document.getElementById("again").onclick = () => { step = -1; answers = []; render(); };
+  document.getElementById("again").onclick = () => { step = -1; answers = []; isRepeat = true; render(); };
+  renderMore(key);
+}
+// Optional questions under the result, one at a time
+function renderMore(type){
+  const x = EXTRA[lang], n = extra.length, box = document.getElementById("more");
+  if (n >= x.qs.length){ box.innerHTML = `<p role="status"><b>${esc(x.thanks)}</b></p>`; return; }
+  const [q, opts] = x.qs[n];
+  box.innerHTML = `<div class="match"><div class="label">${esc(x.more)} · ${n+1} / ${x.qs.length}</div><b>${esc(q)}</b><div class="opts">${opts.map((o,i)=>`<button type="button" class="opt" data-i="${i}"><span>${esc(o)}</span></button>`).join("")}</div></div>`;
+  box.querySelectorAll(".opt").forEach(b => b.onclick = () => { extra.push(+b.dataset.i); save(type); renderMore(type); });
 }
 render();
 </script>
